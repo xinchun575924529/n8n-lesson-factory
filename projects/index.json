@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27 09:18:09",
+  "updatedAt": "2026-11-29 06:56:29",
   "projects": [
     {
       "id": 8965,
@@ -367,6 +367,16 @@
       "mode": "A",
       "selectedAt": "2026/11/27 08:57:40",
       "nameZh": "将WordPress文章用Google TTS和OpenAI转换为多语言语音"
+    },
+    {
+      "id": 23263,
+      "slug": "pre-screen-job-applicants-by-sms-with-anthropic",
+      "dir": "projects/23263-pre-screen-job-applicants-by-sms-with-anthropic",
+      "name": "Pre-screen job applicants by SMS with Anthropic, Twilio and Google Calendar",
+      "status": "research",
+      "mode": "B",
+      "selectedAt": "2026/11/28 08:46:40",
+      "nameZh": "通过短信预筛求职者，结合Anthropic、Twilio和Google Calendar"
     }
   ]
 }
