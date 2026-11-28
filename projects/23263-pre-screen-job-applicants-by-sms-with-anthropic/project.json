@@ -1,0 +1,39 @@
+{
+  "id": 23263,
+  "slug": "pre-screen-job-applicants-by-sms-with-anthropic",
+  "dir": "projects/23263-pre-screen-job-applicants-by-sms-with-anthropic",
+  "name": "Pre-screen job applicants by SMS with Anthropic, Twilio and Google Calendar",
+  "url": "https://n8n.io/workflows/23263/",
+  "views": 42,
+  "recent": 8,
+  "nodeCount": 20,
+  "nodeTypes": [
+    "emailSend",
+    "googleSheets",
+    "httpRequest",
+    "if",
+    "noOp",
+    "set",
+    "webhook",
+    "switch"
+  ],
+  "selection": {
+    "mode": "B",
+    "at": "2026/11/28 08:46:40",
+    "by": "ou_505161df2dcf20cbd42e367100f950b2"
+  },
+  "status": "research",
+  "createdAt": "2026/11/28 08:46:40",
+  "updatedAt": "2026/11/28 08:46:40",
+  "history": [
+    {
+      "at": "2026/11/28 08:46:40",
+      "event": "selected",
+      "mode": "B"
+    }
+  ],
+  "github": {
+    "treeUrl": "https://github.com/xinchun575924529/n8n-lesson-factory/tree/main/projects/23263-pre-screen-job-applicants-by-sms-with-anthropic"
+  },
+  "nameZh": "通过短信预筛求职者，结合Anthropic、Twilio和Google Calendar"
+}
