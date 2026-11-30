@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29 06:56:29",
+  "updatedAt": "2026-11-30 09:18:56",
   "projects": [
     {
       "id": 8965,
@@ -377,6 +377,16 @@
       "mode": "B",
       "selectedAt": "2026/11/28 08:46:40",
       "nameZh": "通过短信预筛求职者，结合Anthropic、Twilio和Google Calendar"
+    },
+    {
+      "id": 1951,
+      "slug": "scrape-and-summarize-webpages-with-ai",
+      "dir": "projects/1951-scrape-and-summarize-webpages-with-ai",
+      "name": "Scrape and summarize webpages with AI",
+      "status": "research",
+      "mode": "B",
+      "selectedAt": "2026/11/30 09:06:00",
+      "nameZh": "用AI抓取并总结网页"
     }
   ]
 }
