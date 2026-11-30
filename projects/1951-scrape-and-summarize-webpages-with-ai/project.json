@@ -1,0 +1,39 @@
+{
+  "id": 1951,
+  "slug": "scrape-and-summarize-webpages-with-ai",
+  "dir": "projects/1951-scrape-and-summarize-webpages-with-ai",
+  "name": "Scrape and summarize webpages with AI",
+  "url": "https://n8n.io/workflows/1951/",
+  "views": 392398,
+  "recent": 3,
+  "nodeCount": 12,
+  "nodeTypes": [
+    "httpRequest",
+    "merge",
+    "set",
+    "stickyNote",
+    "manualTrigger",
+    "html",
+    "chainSummarization",
+    "lmChatOpenAi"
+  ],
+  "selection": {
+    "mode": "B",
+    "at": "2026/11/30 09:06:00",
+    "by": "ou_505161df2dcf20cbd42e367100f950b2"
+  },
+  "status": "research",
+  "createdAt": "2026/11/30 09:06:00",
+  "updatedAt": "2026/11/30 09:06:00",
+  "history": [
+    {
+      "at": "2026/11/30 09:06:00",
+      "event": "selected",
+      "mode": "B"
+    }
+  ],
+  "github": {
+    "treeUrl": "https://github.com/xinchun575924529/n8n-lesson-factory/tree/main/projects/1951-scrape-and-summarize-webpages-with-ai"
+  },
+  "nameZh": "用AI抓取并总结网页"
+}
