@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30 09:18:56",
+  "updatedAt": "2026-12-01 08:57:31",
   "projects": [
     {
       "id": 8965,
@@ -387,6 +387,16 @@
       "mode": "B",
       "selectedAt": "2026/11/30 09:06:00",
       "nameZh": "用AI抓取并总结网页"
+    },
+    {
+      "id": 23460,
+      "slug": "create-ugc-style-product-videos-from-google-shee",
+      "dir": "projects/23460-create-ugc-style-product-videos-from-google-shee",
+      "name": "Create UGC-style product videos from Google Sheets with NanoBanana Pro and Veo",
+      "status": "research",
+      "mode": "B",
+      "selectedAt": "2026/12/1 08:31:40",
+      "nameZh": "从Google Sheets用NanoBanana Pro和Veo创建UGC风格产品视频"
     }
   ]
 }
