@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01 08:57:31",
+  "updatedAt": "2026-12-03 09:55:00",
   "projects": [
     {
       "id": 8965,
@@ -397,6 +397,16 @@
       "mode": "B",
       "selectedAt": "2026/12/1 08:31:40",
       "nameZh": "从Google Sheets用NanoBanana Pro和Veo创建UGC风格产品视频"
+    },
+    {
+      "id": 23667,
+      "slug": "generate-jira-and-xray-test-cases-from-test-plan",
+      "dir": "projects/23667-generate-jira-and-xray-test-cases-from-test-plan",
+      "name": "Generate Jira and Xray test cases from test plans with OpenAI",
+      "status": "research",
+      "mode": "B",
+      "selectedAt": "2026/12/3 09:09:40",
+      "nameZh": "用OpenAI从测试计划生成Jira和Xray测试用例"
     }
   ]
 }
