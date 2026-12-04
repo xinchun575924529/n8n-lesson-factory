@@ -1,0 +1,39 @@
+{
+  "id": 3121,
+  "slug": "ai-powered-short-form-video-generator-with-opena",
+  "dir": "projects/3121-ai-powered-short-form-video-generator-with-opena",
+  "name": "AI-powered short-form video generator with OpenAI, Flux, Kling, and ElevenLabs",
+  "url": "https://n8n.io/workflows/3121/",
+  "views": 121492,
+  "recent": 3,
+  "nodeCount": 12,
+  "nodeTypes": [
+    "googleSheets",
+    "httpRequest",
+    "if",
+    "merge",
+    "set",
+    "googleDrive",
+    "discord",
+    "wait"
+  ],
+  "selection": {
+    "mode": "B",
+    "at": "2026/12/4 09:09:40",
+    "by": "ou_505161df2dcf20cbd42e367100f950b2"
+  },
+  "status": "research",
+  "createdAt": "2026/12/4 09:09:40",
+  "updatedAt": "2026/12/4 09:09:40",
+  "history": [
+    {
+      "at": "2026/12/4 09:09:40",
+      "event": "selected",
+      "mode": "B"
+    }
+  ],
+  "github": {
+    "treeUrl": "https://github.com/xinchun575924529/n8n-lesson-factory/tree/main/projects/3121-ai-powered-short-form-video-generator-with-opena"
+  },
+  "nameZh": "AI短视频生成器：OpenAI、Flux、Kling、ElevenLabs"
+}
