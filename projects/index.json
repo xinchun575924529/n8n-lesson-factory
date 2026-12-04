@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03 09:55:00",
+  "updatedAt": "2026-12-04 09:31:43",
   "projects": [
     {
       "id": 8965,
@@ -407,6 +407,16 @@
       "mode": "B",
       "selectedAt": "2026/12/3 09:09:40",
       "nameZh": "用OpenAI从测试计划生成Jira和Xray测试用例"
+    },
+    {
+      "id": 3121,
+      "slug": "ai-powered-short-form-video-generator-with-opena",
+      "dir": "projects/3121-ai-powered-short-form-video-generator-with-opena",
+      "name": "AI-powered short-form video generator with OpenAI, Flux, Kling, and ElevenLabs",
+      "status": "research",
+      "mode": "B",
+      "selectedAt": "2026/12/4 09:09:40",
+      "nameZh": "AI短视频生成器：OpenAI、Flux、Kling、ElevenLabs"
     }
   ]
 }
