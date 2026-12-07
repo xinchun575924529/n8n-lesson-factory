@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04 09:31:43",
+  "updatedAt": "2026-12-07 13:01:19",
   "projects": [
     {
       "id": 8965,
@@ -417,6 +417,16 @@
       "mode": "B",
       "selectedAt": "2026/12/4 09:09:40",
       "nameZh": "AI短视频生成器：OpenAI、Flux、Kling、ElevenLabs"
+    },
+    {
+      "id": 5035,
+      "slug": "generate-auto-post-ai-videos-to-social-media-wit",
+      "dir": "projects/5035-generate-auto-post-ai-videos-to-social-media-wit",
+      "name": "Generate & auto-post AI videos to social media with Veo3 and Blotato",
+      "status": "research",
+      "mode": "B",
+      "selectedAt": "2026/12/7 12:49:44",
+      "nameZh": "使用Veo3和Blotato生成AI视频并自动发布到社交媒体"
     }
   ]
 }
