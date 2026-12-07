@@ -1,0 +1,39 @@
+{
+  "id": 5035,
+  "slug": "generate-auto-post-ai-videos-to-social-media-wit",
+  "dir": "projects/5035-generate-auto-post-ai-videos-to-social-media-wit",
+  "name": "Generate & auto-post AI videos to social media with Veo3 and Blotato",
+  "url": "https://n8n.io/workflows/5035/",
+  "views": 292758,
+  "recent": 10,
+  "nodeCount": 10,
+  "nodeTypes": [
+    "googleSheets",
+    "httpRequest",
+    "set",
+    "wait",
+    "stickyNote",
+    "scheduleTrigger",
+    "agent",
+    "lmChatOpenAi"
+  ],
+  "selection": {
+    "mode": "B",
+    "at": "2026/12/7 12:49:44",
+    "by": "ou_505161df2dcf20cbd42e367100f950b2"
+  },
+  "status": "research",
+  "createdAt": "2026/12/7 12:49:44",
+  "updatedAt": "2026/12/7 12:49:44",
+  "history": [
+    {
+      "at": "2026/12/7 12:49:44",
+      "event": "selected",
+      "mode": "B"
+    }
+  ],
+  "github": {
+    "treeUrl": "https://github.com/xinchun575924529/n8n-lesson-factory/tree/main/projects/5035-generate-auto-post-ai-videos-to-social-media-wit"
+  },
+  "nameZh": "使用Veo3和Blotato生成AI视频并自动发布到社交媒体"
+}
