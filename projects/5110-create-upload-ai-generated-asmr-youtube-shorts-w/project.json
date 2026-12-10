@@ -1,0 +1,39 @@
+{
+  "id": 5110,
+  "slug": "create-upload-ai-generated-asmr-youtube-shorts-w",
+  "dir": "projects/5110-create-upload-ai-generated-asmr-youtube-shorts-w",
+  "name": "Create & upload AI-generated ASMR YouTube Shorts with Seedance, Fal AI, and GPT-4",
+  "url": "https://n8n.io/workflows/5110/",
+  "views": 240359,
+  "recent": 9,
+  "nodeCount": 13,
+  "nodeTypes": [
+    "googleSheets",
+    "httpRequest",
+    "telegram",
+    "gmail",
+    "youTube",
+    "wait",
+    "stickyNote",
+    "code"
+  ],
+  "selection": {
+    "mode": "A",
+    "at": "2026/12/10 08:29:40",
+    "by": "ou_505161df2dcf20cbd42e367100f950b2"
+  },
+  "status": "backlog",
+  "createdAt": "2026/12/10 08:29:40",
+  "updatedAt": "2026/12/10 08:29:40",
+  "history": [
+    {
+      "at": "2026/12/10 08:29:40",
+      "event": "selected",
+      "mode": "A"
+    }
+  ],
+  "github": {
+    "treeUrl": "https://github.com/xinchun575924529/n8n-lesson-factory/tree/main/projects/5110-create-upload-ai-generated-asmr-youtube-shorts-w"
+  },
+  "nameZh": "使用Seedance、Fal AI和GPT-4创建并上传AI生成的ASMR YouTube Shorts"
+}
