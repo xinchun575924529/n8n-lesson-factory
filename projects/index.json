@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10 08:48:12",
+  "updatedAt": "2026-12-14 12:02:04",
   "projects": [
     {
       "id": 8965,
@@ -437,6 +437,29 @@
       "mode": "A",
       "selectedAt": "2026/12/10 08:29:40",
       "nameZh": "使用Seedance、Fal AI和GPT-4创建并上传AI生成的ASMR YouTube Shorts"
+    },
+    {
+      "id": 4352,
+      "slug": "ai-powered-multi-social-media-post-automation-go",
+      "dir": "projects/4352-ai-powered-multi-social-media-post-automation-go",
+      "name": "AI-powered multi-social media post automation: Google Trends & Perplexity AI",
+      "status": "video",
+      "mode": "B",
+      "selectedAt": "2026/12/12 09:36:40",
+      "nameZh": "结合热搜话题和AI，自动生成内容并发布到多个社交平台。",
+      "lesson": 22,
+      "site": "https://xinchun575924529.github.io/n8n-lesson-22-hot-search-social-auto-post/",
+      "repo": "https://github.com/xinchun575924529/n8n-lesson-22-hot-search-social-auto-post"
+    },
+    {
+      "id": 5385,
+      "slug": "lead-generation-system-google-maps-to-email-scra",
+      "dir": "projects/5385-lead-generation-system-google-maps-to-email-scra",
+      "name": "Lead generation system: Google Maps to email scraper with Google Sheets export",
+      "status": "backlog",
+      "mode": "A",
+      "selectedAt": "2026/12/13 08:21:20",
+      "nameZh": "谷歌地图线索抓取并导出Google Sheets的获客系统"
     }
   ]
 }
