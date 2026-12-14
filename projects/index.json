@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14 12:02:04",
+  "updatedAt": "2026-12-14 12:16:47",
   "projects": [
     {
       "id": 8965,
@@ -460,6 +460,16 @@
       "mode": "A",
       "selectedAt": "2026/12/13 08:21:20",
       "nameZh": "谷歌地图线索抓取并导出Google Sheets的获客系统"
+    },
+    {
+      "id": 4110,
+      "slug": "clone-viral-tiktoks-with-ai-avatars-auto-post-to",
+      "dir": "projects/4110-clone-viral-tiktoks-with-ai-avatars-auto-post-to",
+      "name": "Clone viral TikToks with AI avatars & auto-post to 9 platforms using Perplexity & Blotato",
+      "status": "research",
+      "mode": "B",
+      "selectedAt": "2026/12/14 12:16:30",
+      "nameZh": "用AI虚拟形象克隆热门TikTok视频并自动发布至9个平台，借助Perplexity与Blotato"
     }
   ]
 }
