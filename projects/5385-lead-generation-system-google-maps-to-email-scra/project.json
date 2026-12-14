@@ -1,0 +1,39 @@
+{
+  "id": 5385,
+  "slug": "lead-generation-system-google-maps-to-email-scra",
+  "dir": "projects/5385-lead-generation-system-google-maps-to-email-scra",
+  "name": "Lead generation system: Google Maps to email scraper with Google Sheets export",
+  "url": "https://n8n.io/workflows/5385/",
+  "views": 137934,
+  "recent": 5,
+  "nodeCount": 11,
+  "nodeTypes": [
+    "googleSheets",
+    "httpRequest",
+    "splitInBatches",
+    "wait",
+    "stickyNote",
+    "code",
+    "manualTrigger",
+    "filter"
+  ],
+  "selection": {
+    "mode": "A",
+    "at": "2026/12/13 08:21:20",
+    "by": "ou_505161df2dcf20cbd42e367100f950b2"
+  },
+  "status": "backlog",
+  "createdAt": "2026/12/13 08:21:20",
+  "updatedAt": "2026/12/13 08:21:20",
+  "history": [
+    {
+      "at": "2026/12/13 08:21:20",
+      "event": "selected",
+      "mode": "A"
+    }
+  ],
+  "github": {
+    "treeUrl": "https://github.com/xinchun575924529/n8n-lesson-factory/tree/main/projects/5385-lead-generation-system-google-maps-to-email-scra"
+  },
+  "nameZh": "谷歌地图线索抓取并导出Google Sheets的获客系统"
+}
